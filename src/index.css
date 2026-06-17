@@ -1,0 +1,155 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --color-brand-blue: #1E293B;
+  --color-brand-gold: #D4A017;
+  --color-brand-lightgold: #F9F1DC;
+  --color-brand-bg: #F8F9FA;
+  
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --radius-xl: 12px;
+}
+
+/* Custom Notion-like subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.45);
+}
+
+/* Base custom interactive states */
+.apple-glass {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+.apple-glass-dark {
+  background: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(6px);
+}
+
+/* High Density Custom Helpers */
+.hd-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  padding: 18px;
+  transition: all 0.15s ease-in-out;
+}
+
+.dark .hd-card {
+  background-color: #1E293B;
+  border-color: #334155;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.hd-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.025em;
+  line-height: 1;
+}
+
+.hd-status-review {
+  background-color: #FEF3C7;
+  color: #D97706;
+}
+.dark .hd-status-review {
+  background-color: #78350F;
+  color: #FDE68A;
+}
+
+.hd-status-approved {
+  background-color: #D1FAE5;
+  color: #059669;
+}
+.dark .hd-status-approved {
+  background-color: #064E3B;
+  color: #A7F3D0;
+}
+
+.hd-status-draft {
+  background-color: #F1F5F9;
+  color: #64748B;
+}
+.dark .hd-status-draft {
+  background-color: #334155;
+  color: #94A3B8;
+}
+
+.hd-status-urgent {
+  background-color: #FEE2E2;
+  color: #B91C1C;
+}
+.dark .hd-status-urgent {
+  background-color: #7F1D1D;
+  color: #FCA5A5;
+}
+
+.hd-item-row {
+  padding: 10px 12px;
+  border-bottom: 1px solid #F1F5F9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  transition: background-color 0.1s ease;
+}
+
+.dark .hd-item-row {
+  border-bottom-color: #334155/50;
+}
+
+.hd-item-row:hover {
+  background-color: rgba(241, 245, 249, 0.5);
+}
+.dark .hd-item-row:hover {
+  background-color: rgba(51, 65, 85, 0.3);
+}
+
+.hd-item-row:last-child {
+  border-bottom: none;
+}
+
+/* Custom outline buttons */
+.btn-gold {
+  background-color: #D4A017;
+  color: #FFFFFF;
+}
+
+.btn-gold:hover {
+  background-color: #C08F10;
+}
+
+/* Fade in animation styles */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+

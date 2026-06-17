@@ -1,0 +1,6 @@
+{
+  "name": "Harry's Practice Journal",
+  "description": "클라리넷 입시 레슨을 체계적으로 관리하기 위한 개인용 웹앱 (선생님, 학생, 학부모 다이얼로그 및 다이어리)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
